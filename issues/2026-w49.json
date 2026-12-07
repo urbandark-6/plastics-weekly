@@ -1,0 +1,562 @@
+{
+  "issue": "2026-w49",
+  "week_standard": "ISO 8601",
+  "period": {
+    "start": "2026-11-30",
+    "end": "2026-12-04"
+  },
+  "published": "2026-12-07",
+  "china_prices": [
+    {
+      "product": "PP",
+      "tier": "focus",
+      "currency": "CNY",
+      "unit": "t",
+      "spot": {
+        "open": 9483.0,
+        "close": 10217.0,
+        "change_pct": 7.73,
+        "period": "week",
+        "open_as_of": "2026-11-30",
+        "close_as_of": "2026-12-04"
+      },
+      "futures": {
+        "exchange": "DCE",
+        "contract": "PP2701",
+        "close": 9208.0,
+        "change_pct_day": -1.9,
+        "as_of": "2026-12-04"
+      }
+    },
+    {
+      "product": "LLDPE",
+      "tier": "focus",
+      "currency": "CNY",
+      "unit": "t",
+      "spot": {
+        "open": 9347.0,
+        "close": 9858.0,
+        "change_pct": 5.47,
+        "period": "week",
+        "open_as_of": "2026-11-30",
+        "close_as_of": "2026-12-04"
+      },
+      "futures": {
+        "exchange": "DCE",
+        "contract": "L2701",
+        "close": 8723.0,
+        "change_pct_day": -1.82,
+        "as_of": "2026-12-04"
+      }
+    },
+    {
+      "product": "HDPE",
+      "tier": "focus",
+      "currency": "CNY",
+      "unit": "t",
+      "spot": {
+        "open": 10050.0,
+        "close": 10100.0,
+        "change_pct": 0.5,
+        "period": "week",
+        "open_as_of": "2026-11-30",
+        "close_as_of": "2026-12-04"
+      },
+      "futures": null
+    },
+    {
+      "product": "LDPE",
+      "tier": "focus",
+      "currency": "CNY",
+      "unit": "t",
+      "spot": {
+        "open": 10867.0,
+        "close": 11367.0,
+        "change_pct": 4.6,
+        "period": "week",
+        "open_as_of": "2026-11-30",
+        "close_as_of": "2026-12-04"
+      },
+      "futures": null
+    },
+    {
+      "product": "PVC SG-5",
+      "tier": "brief",
+      "currency": "CNY",
+      "unit": "t",
+      "spot": {
+        "open": 5085.0,
+        "close": 5145.0,
+        "change_pct": 1.18,
+        "period": "week",
+        "open_as_of": "2026-11-30",
+        "close_as_of": "2026-12-04"
+      },
+      "futures": {
+        "exchange": "DCE",
+        "contract": "V2701",
+        "close": 5126.0,
+        "change_pct_day": -0.6,
+        "as_of": "2026-12-04"
+      }
+    },
+    {
+      "product": "PET",
+      "tier": "brief",
+      "currency": "CNY",
+      "unit": "t",
+      "spot": {
+        "open": 8339.0,
+        "close": 8520.0,
+        "change_pct": 2.17,
+        "period": "week",
+        "open_as_of": "2026-11-30",
+        "close_as_of": "2026-12-04"
+      },
+      "futures": {
+        "exchange": "ZCE",
+        "contract": "PR2701",
+        "close": 7896.0,
+        "change_pct_day": -1.84,
+        "as_of": "2026-12-04"
+      }
+    }
+  ],
+  "export_prices": [
+    {
+      "product": "PP raffia",
+      "basis": "FOB Qingdao",
+      "currency": "USD",
+      "unit": "t",
+      "as_of": "2026-12-04",
+      "price": {
+        "low": 1300.0,
+        "high": 1300.0
+      },
+      "trend": null
+    },
+    {
+      "product": "PP raffia",
+      "basis": "FOB Ningbo",
+      "currency": "USD",
+      "unit": "t",
+      "as_of": "2026-12-04",
+      "price": {
+        "low": 1360.0,
+        "high": 1360.0
+      },
+      "trend": null
+    },
+    {
+      "product": "PP raffia",
+      "basis": "FOB Huangpu",
+      "currency": "USD",
+      "unit": "t",
+      "as_of": "2026-12-04",
+      "price": {
+        "low": 1360.0,
+        "high": 1360.0
+      },
+      "trend": null
+    },
+    {
+      "product": "LLDPE film",
+      "basis": "CIF Xiamen (ExxonMobil 2018AY)",
+      "currency": "USD",
+      "unit": "t",
+      "as_of": "2026-12-04",
+      "price": {
+        "low": 1220.0,
+        "high": 1220.0
+      },
+      "trend": null
+    },
+    {
+      "product": "LLDPE film",
+      "basis": "CFR China (Oilchem quotes, range)",
+      "currency": "USD",
+      "unit": "t",
+      "as_of": "2026-12-04",
+      "price": {
+        "low": 1180.0,
+        "high": 1220.0
+      },
+      "trend": null
+    }
+  ],
+  "crude_oil": {
+    "unit": "USD/bbl",
+    "as_of": "2026-12-04",
+    "brent": {
+      "close": 91.63,
+      "change_pct_week": 0.87
+    },
+    "wti": {
+      "close": 83.15,
+      "change_pct_week": 0.08
+    }
+  },
+  "content": {
+    "zh": {
+      "title": "全球塑料原料市场周报 | 2026年第49周（11月30日–12月4日）",
+      "summary": "布伦特2月合约周五收于 91.63 美元，较上周五同一合约周涨 0.87%；中国 PP 现货周涨 7.73%，LLDPE 现货涨 5.47%，PVC 现货涨 1.18%，期货周五回落；PET 瓶片现货涨 2.17%。",
+      "focus_heading": "本周重点：原油、PP、PE",
+      "other_heading": "其他品种简讯",
+      "sections": [
+        {
+          "key": "crude",
+          "tier": "focus",
+          "heading": "原油",
+          "text": "布伦特2月合约周五收于 91.63 美元/桶，当日跌 1.41%，较上周五的同一2月合约（90.84 美元）周涨 0.87%（0.79 美元）；本周布伦特近月合约由1月换为2月，若与上周五1月合约收盘（95.44 美元）相比则下跌约 4.0%。WTI 1月合约收于 83.15 美元/桶，周涨 0.08%（0.07 美元），结束连续四周下跌。周四布伦特和 WTI 分别跌 2.5% 和 3%。美国11月非农就业减少 6,000 人，市场预期增加 9 万人；美国原油和成品油库存上升，市场关注点转向2027年供应过剩，压过霍尔木兹海峡油轮遇袭等中东供应风险（路透、彭博、EnergyNow，12月4日）。美国钻机数 607 部。彭博称，布伦特未平仓合约降至2024年9月以来最低，年底流动性变薄放大了价格波动；华尔街日报称，欧佩克+推迟确定2027年产量目标。"
+        },
+        {
+          "key": "pp",
+          "tier": "focus",
+          "heading": "聚丙烯 PP",
+          "text": "生意社 PP 拉丝现货周内由 9,483 升至 10,217 元/吨，周涨 7.73%，居通用塑料榜首；12月4日基准价 10,233 元/吨，较大商所 PP2701 升水 1,025 元/吨（12月3日为 489）。PP2701 周五收 9,208 元/吨，较前一日结算价跌 178 元（1.90%），较上周五（8,828）周涨 4.30%，结束六个交易日连涨（CommoPlast）。隆众称，12月3日全国 PP 拉丝均价 10,014 元/吨，周涨 236 元（2.42%）；周产量 67.44 万吨，产能利用率降至 63.70%，商业库存 63.63 万吨，周降 7.53%；油制 PP 周均利润 652.59 元/吨，煤制 PP 利润 1,451.60 元/吨。供应偏紧和地缘事件推动反弹，但需求淡季压制涨幅；神华包头煤化工周五竞拍成交 60.6%，周四为全部售出（CommoPlast）。12月4日中国 PP 拉丝出口报盘：FOB 青岛 1,300、宁波 1,360、黄埔 1,360 美元/吨，较11月27日分别上调 85、120、40 美元；隆众称海外买家观望，出口询盘不足，成交集中在低价区间。印度生产商自12月1日起大幅下调 PP 价格。"
+        },
+        {
+          "key": "pe",
+          "tier": "focus",
+          "heading": "聚乙烯 PE",
+          "text": "生意社现货 LLDPE 周涨 5.47% 至 9,858 元/吨，LDPE 涨 4.60% 至 11,367 元/吨，HDPE 小涨 0.50% 至 10,100 元/吨。大商所 LLDPE 期货 L2701 周五收 8,723 元/吨，当日跌 1.82%（162 元），较上周五（8,331）周涨 4.71%。隆众称，12月3日中国 LDPE 主流均价涨 659 元至 10,994 元/吨（6.38%），供应偏紧和地缘因素推动，预计下周均价再涨 2.33% 至 11,250 元/吨；PE 周产量 65.72 万吨，产能利用率 70.09%，检修影响量 16.38 万吨，下游开工率 41.06%。CommoPlast 称，多套 LLDPE 装置意外停车推动中国 PE 上涨，但下游对涨价后的采购兴趣不足。美元报盘方面，隆众称12月4日 LLDPE 膜料中国 CFR 报价 1,180–1,220 美元/吨，较前一日上涨 5–20 美元；埃克森 2018AY 报 1,220 美元/吨 CIF 厦门。11月27日至12月3日一周，隆众称中国 CFR 价格普遍上涨 20–70 美元，其中 LLDPE 1,100–1,130 美元/吨、LDPE 1,250–1,300 美元/吨。"
+        },
+        {
+          "key": "pvc",
+          "tier": "brief",
+          "heading": "PVC",
+          "text": "现货周涨 1.18% 至 5,145 元/吨（周初 5,085）；大商所 PVC 期货 V2701 周五收 5,126 元/吨，较前一日结算价跌 31 元（0.60%），较上周五（5,049）周涨 1.53%。CommoPlast 称，中国 PVC 内销和出口报盘在期货走强、季节性煤炭成本支撑和商业库存下降带动下升至12月；与此同时，台湾一家大型 PVC 生产商公布12月至1月降价，重设印度和东南亚进口基准，亚洲 PVC 市场明显分化。印度方面，据 PolyMart（12月4日），信实自12月4日起将 PVC 价格下调 6,000 卢比/吨。本周暂无更新的 PVC 出口价公开数据。"
+        },
+        {
+          "key": "pet",
+          "tier": "brief",
+          "heading": "PET 瓶片",
+          "text": "生意社现货周初 8,339、周末 8,520 元/吨，周涨 2.17%（12月4日单日 -0.21%）；郑商所 PET 瓶片期货 PR2701 周五收 7,896 元/吨，较前一日结算价跌 148 元（1.84%），较上周五（7,800）周涨 1.23%，生意社现货基差 624.08 元/吨。隆众称，11月27日至12月3日华东水瓶级现货均价 8,437 元/吨，周涨 3.14%；受 PTA 和乙二醇供应偏紧推动，价格上扬；周产量 32.96 万吨，周降 2.97%，行业周均利润 -212.12 元/吨，亏损较上周收窄 128.92 元；下游软饮料开工 50–70%，以刚需补货为主。12月4日江苏三家水瓶级 PET 报价 8,420–8,630 元/吨，日内逐步下调，尾盘偏弱（生意社）。本周暂无更新的 PET 出口价公开数据。"
+        },
+        {
+          "key": "outlook",
+          "tier": "outlook",
+          "heading": "下周展望",
+          "text": "关注美国就业和库存数据对油价的影响，以及欧佩克+推迟2027年目标后的政策信号和霍尔木兹海峡的安全局势；年底流动性变薄，布伦特在 91 美元附近的波动可能加大。中国 PP 现货较期货升水扩大到 1,025 元/吨，期货周五回落，现货高位面临让利压力；隆众预计下周 LDPE 均价继续上涨，但下游开工率仅 41%，高价抑制采购。东南亚和印度的年终去库存报盘继续压低进口价，欧洲12月乙烯、丙烯合约下调 110 欧元/吨，PE 受美国进口货源的压力大于 PP。采购建议：小批量分批，不追高现货；出口客户关注中国 FOB 报价能否站稳 1,300 美元/吨以上。"
+        }
+      ],
+      "regions": [
+        {
+          "region": "东南亚",
+          "text": "Credco/ChemOrbis（12月3日）称，东南亚一家生产商公布12月报盘：LDPE 较上期下调 110 美元/吨（膜料 1,730、注塑 1,770、涂覆 1,790 美元/吨 CIF 东南亚），PP 下调 80 美元/吨（均聚拉丝 1,650、嵌段注塑 1,800、无规注塑 1,900 美元/吨），贸易商称实际成交可能明显低于报盘。ChemOrbis（12月4日）称，美国和中东的积极进口报盘及本地大幅降价使东南亚 PE 继续下跌，美国年底去库存报盘在越南最明显；Polymerupdate 称，截至12月2日当周东南亚 LLDPE 膜料周降 30–40 美元/吨。CommoPlast 称，中国 PP 反弹在越南进展有限，韩国和沙特货源报价更低，越南盾周内贬值 1.76%；印尼买家抵制中国涨价，印尼盾创历史新低；马来西亚进口回升难敌疲弱的本地市场。"
+        },
+        {
+          "region": "南亚",
+          "text": "印度：据 PolyMart、Plastic4trade 和印度石油公司（IOCL）通告（11月30日–12月1日），信实自12月1日起下调 PP 价格：纤维与长丝 13,000 卢比/吨、注塑 11,000、其他内销领域 10,000、视同出口 8,000；PE 方面 HDPE 降 7,000、LLDPE 降 10,000、LDPE 按牌号降 5,000–25,000 卢比/吨，PE 和 PP 的价格保护同时取消；IOCL 同步下调。ChemOrbis 称这是不到两周内第三次下调 PP。PolyMart（12月4日）称，信实自12月4日起将 PVC 下调 6,000 卢比/吨；信实公布12月 X、Y 激励计划（Plastemart，12月4–5日）。Polymerupdate 称，截至12月2日当周印度 LLDPE 膜料进口报价周降 50–60 美元/吨。卢比由 12月1日的 92.04 兑 1 美元走弱至 12月3日的 93.19。孟加拉国：本周暂无孟加拉国公开价格数据（Polymerupdate 仅在12月3日报道再生料价格下跌，详情需订阅）。"
+        },
+        {
+          "region": "欧洲",
+          "text": "12月乙烯和丙烯合约均较11月下调 110 欧元/吨（乙烯 1,525、丙烯 1,460 欧元/吨）。ChemOrbis（12月2日）称，已公布12月价格的少数卖家降幅接近单体降幅，PE 因美国货源充足，承压大于 PP；Plasteurope 称12月聚乙烯价格将大幅下滑。Polymerupdate（12月4日）称，欧洲 LLDPE 现货为 1,255–1,265 欧元/吨 FD NWE，周降 20 欧元，大陆合约价持稳、英国小幅下调；HDPE 现货走软，PP 现货大幅下跌而合约价基本稳定。"
+        },
+        {
+          "region": "美国",
+          "text": "陶氏首席执行官（12月2日，据 ResinBridge 引述的转录稿，属二手来源）称，北美10月 PE 结算上涨 5 美分/磅，11月持平，公司仍看到年底前再涨价的空间，但未给出幅度；Plastics News（12月4日）称北美11月 PE 价格持平。Platts/ChemWeek（12月3日）称，美洲 PE 市场随年底临近偏弱；ChemOrbis 称，美国 PE 年底去库存报盘较往年更晚、更有选择地出现，在越南、土耳其和非洲最明显。ChemPortal 称，美国 HDPE 注塑（休斯敦 FAS 现货）由 1,070–1,090 降至 905–925 美元/吨（11月25–27日评估）。Polymerupdate（12月4日）称，美国 PP 出口价格在需求疲弱、区域供应充足下持稳。"
+        },
+        {
+          "region": "拉丁美洲",
+          "text": "Polymerupdate（12月4日）称，拉美 HDPE 价格在买盘疲弱和报盘竞争下出现分化，LLDPE 价格走低。ChemPortal 称，巴西 HDPE 膜料 CFR 现货由 1,320–1,350 降至 1,200–1,230 美元/吨（11月25–27日评估）。据 ECHEMI 和 Argus（11月30日–12月2日），巴西外贸委员会 Gecex 11月26日指示对美国和加拿大 PE 反倾销税的公共利益调整进行技术复核，现行税率不变；Braskem 要求将税额提高到美国货 456.10、加拿大货 323.16 美元/吨。本周暂无更多拉美树脂成交价格数据。"
+        },
+        {
+          "region": "非洲",
+          "text": "Indorama Eleme 自12月1日起执行的价格表（哈科特港出厂，未含 7.5% 增值税）：LLDPE 膜料 209.39 万奈拉/吨（较11月23日价格表降 4.99 万），HDPE 膜料 205.3 万奈拉/吨（降 10 万），PP 拉丝 223.39 万奈拉/吨（降 3.49 万）。ChemOrbis（12月4日）称，美国 PE 年底去库存报盘在非洲部分市场有选择地成交。本周暂无其他非洲公开价格数据。"
+        }
+      ],
+      "export_note": "出口价为报盘或成交参考区间，具体以实际询价为准。本周暂无更新的东南亚 CFR 和 PVC、PET 出口价公开数据。",
+      "sources": "数据来源：大连商品交易所、郑州商品交易所、生意社、隆众资讯、CommoPlast、ChemOrbis、Polymerupdate、Plastic4trade、PolyMart、PlasInsight、Credco、Plasteurope、ChemPortal、Plastics News、Reuters、CNBC、Bloomberg、EnergyNow、Indorama Eleme。仅供参考，不构成交易建议。"
+    },
+    "en": {
+      "title": "Global Plastics Raw Materials Weekly | Week 49, 2026 (Nov 30–Dec 4)",
+      "summary": "February Brent settled at $91.63, up 0.87% on the week against the same contract; China PP spot rose 7.73%, LLDPE 5.47% and PVC 1.18%, with futures falling back on Friday; PET chip spot gained 2.17%.",
+      "focus_heading": "This week’s focus: crude, PP, PE",
+      "other_heading": "Other products in brief",
+      "sections": [
+        {
+          "key": "crude",
+          "tier": "focus",
+          "heading": "Crude oil",
+          "text": "February Brent settled at $91.63/bbl on Friday, down 1.41% on the day and up 0.87% ($0.79) on the week against last Friday’s close for the same February contract ($90.84); the front month rolled from January to February during the week, so against last Friday’s January close ($95.44) Brent is down about 4.0%. January WTI settled at $83.15, up 0.08% ($0.07) on the week, snapping a four-week losing streak. On Thursday Brent and WTI had fallen 2.5% and 3%. US payrolls fell by 6,000 in November against an expected gain of 90,000, and rising US crude and fuel inventories shifted attention to a 2027 surplus, outweighing Middle East supply risks such as tanker attacks near Hormuz (Reuters, Bloomberg, EnergyNow, Dec 4). The US rig count was 607. Bloomberg said Brent open interest fell to its lowest since September 2024, with thin year-end liquidity amplifying swings; the Wall Street Journal noted OPEC+ has delayed setting 2027 output targets."
+        },
+        {
+          "key": "pp",
+          "tier": "focus",
+          "heading": "Polypropylene (PP)",
+          "text": "100ppi raffia spot rose from CNY 9,483 to 10,217/t over the week, up 7.73% and the top gainer on the commodity-plastics table; the Dec 4 benchmark was CNY 10,233/t, CNY 1,025/t above DCE PP2701 (489 on Dec 3). PP2701 closed Friday at CNY 9,208/t, down CNY 178 (1.90%) on the previous settlement but up 4.30% from last Friday (8,828), ending a six-session winning streak (CommoPlast). Oilchem put the national raffia average at CNY 10,014/t on Dec 3, up CNY 236 (2.42%) on the week; weekly output was 674,400 t with utilization down to 63.70%, commercial stocks fell 7.53% to 636,300 t, and weekly margins were CNY 652.59/t for oil-based and 1,451.60/t for coal-based PP. Tight supply and geopolitical events drove the rebound, while the seasonal demand lull capped it; Friday’s Shenhua Baotou auction cleared 60.6% after Thursday’s full sell-out (CommoPlast). Chinese raffia export offers on Dec 4 were $1,300 FOB Qingdao and $1,360 at Ningbo and Huangpu, up $85, $120 and $40 from Nov 27; Oilchem said overseas buyers stayed on the sidelines with weak inquiries, and deals clustered at the low end. Indian producers cut PP sharply from Dec 1."
+        },
+        {
+          "key": "pe",
+          "tier": "focus",
+          "heading": "Polyethylene (PE)",
+          "text": "100ppi spot LLDPE rose 5.47% to CNY 9,858/t, LDPE 4.60% to 11,367 and HDPE 0.50% to 10,100. DCE LLDPE futures L2701 closed Friday at CNY 8,723/t, down 1.82% (CNY 162) on the day and up 4.71% from last Friday (8,331). Oilchem said China’s mainstream LDPE average rose CNY 659 to 10,994/t (6.38%) on Dec 3 on tight supply and geopolitics, and it expects next week’s average to gain another 2.33% to 11,250; weekly PE output was 657,200 t at 70.09% utilization, with 163,800 t lost to maintenance, and downstream operating rates were 41.06%. CommoPlast said several unplanned LLDPE outages drove China’s PE higher, though converters showed little appetite after the rise. In US-dollar offers, Oilchem put LLDPE film at $1,180–1,220/t CFR China on Dec 4, up $5–20 on the day, with ExxonMobil 2018AY at $1,220 CIF Xiamen. For Nov 27–Dec 3, Oilchem said China CFR prices mostly rose $20–70, with LLDPE at $1,100–1,130/t and LDPE at $1,250–1,300."
+        },
+        {
+          "key": "pvc",
+          "tier": "brief",
+          "heading": "PVC",
+          "text": "Spot PVC rose 1.18% to CNY 5,145/t (from 5,085); DCE PVC futures V2701 closed Friday at CNY 5,126/t, down CNY 31 (0.60%) on the previous settlement and up 1.53% from last Friday (5,049). CommoPlast said China’s domestic and export PVC offers pushed higher into December on firmer futures, seasonal coal-cost support and shrinking commercial stocks, while a major Taiwanese producer’s December–January price cuts reset import benchmarks in India and Southeast Asia, leaving Asian PVC sharply divided. In India, PolyMart (Dec 4) reported that Reliance cut PVC by INR 6,000/t from Dec 4. No newer public PVC export prices were seen this week."
+        },
+        {
+          "key": "pet",
+          "tier": "brief",
+          "heading": "PET bottle chips",
+          "text": "Spot opened the week at CNY 8,339/t and closed at 8,520, up 2.17% (down 0.21% on Dec 4 alone). ZCE PET futures PR2701 closed Friday at CNY 7,896/t, down CNY 148 (1.84%) on the previous settlement but up 1.23% from last Friday (7,800); the spot basis was CNY 624.08/t per 100ppi. Oilchem put the East China water-bottle-grade spot average for Nov 27–Dec 3 at CNY 8,437/t, up 3.14% on tight PTA and MEG supply; weekly output fell 2.97% to 329,600 t and weekly margins were –CNY 212.12/t, a CNY 128.92 narrowing of the loss; downstream soft-drink operating rates were 50–70% with only essential restocking. Three Jiangsu bottle-grade producers quoted CNY 8,420–8,630/t on Dec 4, easing through the day to a weak close (100ppi). No newer public PET export prices were seen this week."
+        },
+        {
+          "key": "outlook",
+          "tier": "outlook",
+          "heading": "Outlook",
+          "text": "Watch how US jobs and inventory data feed into crude, plus OPEC+ policy signals after it delayed its 2027 targets and security around Hormuz; with thin year-end liquidity, Brent near $91 may swing more. Chinese PP spot now sits CNY 1,025/t above futures, which fell on Friday, so the high spot level faces discounting pressure; Oilchem expects LDPE to rise again next week, but downstream operating rates are only 41% and high prices curb buying. Year-end destocking offers keep pressing import prices in Southeast Asia and India, and Europe’s December ethylene and propylene contracts fell €110/t, with PE facing more pressure than PP from US imports. Buyers: buy in small batches and do not chase high spot prices; exporters should watch whether Chinese FOB offers hold above $1,300/t."
+        }
+      ],
+      "regions": [
+        {
+          "region": "Southeast Asia",
+          "text": "Credco/ChemOrbis (Dec 3) reported that a Southeast Asian producer announced December offers: LDPE down $110/t from its previous notice (film $1,730, injection $1,770, coating $1,790/t CIF Southeast Asia) and PP down $80/t (homo raffia $1,650, block-copolymer injection $1,800, random-copolymer injection $1,900), with traders noting deals could close well below the offers. ChemOrbis (Dec 4) said aggressive US and Middle Eastern import offers and steep local cuts pushed Southeast Asian PE lower, with US year-end destocking offers most visible in Vietnam; Polymerupdate put LLDPE film down $30–40/t in the week to Dec 2. CommoPlast said China’s PP rebound made little headway in Vietnam as South Korean and Saudi cargoes were cheaper and the dong fell 1.76% on the week; Indonesian buyers resisted Chinese increases amid a record-low rupiah, and Malaysia’s import recovery struggled against a weak domestic market."
+        },
+        {
+          "region": "South Asia",
+          "text": "India: PolyMart, Plastic4trade and Indian Oil circulars (Nov 30–Dec 1) show Reliance cut PP from Dec 1 by INR 13,000/t for fibre and filament, 11,000 for injection moulding, 10,000 for other domestic sectors and 8,000 for deemed exports; in PE, HDPE fell INR 7,000, LLDPE 10,000 and LDPE 5,000–25,000/t by grade, and price protection on PE and PP was withdrawn; IOCL followed. ChemOrbis called it the third PP cut in under two weeks. PolyMart (Dec 4) said Reliance cut PVC by INR 6,000/t from Dec 4, and Reliance announced December X and Y incentive schemes (Plastemart, Dec 4–5). Polymerupdate put Indian LLDPE film import offers down $50–60/t in the week to Dec 2. The rupee weakened from 92.04 per dollar on Dec 1 to 93.19 on Dec 3. Bangladesh: no public Bangladesh price data this week (Polymerupdate only reported lower recycled-polymer prices on Dec 3, with details behind a paywall)."
+        },
+        {
+          "region": "Europe",
+          "text": "December ethylene and propylene contracts both settled €110/t below November (ethylene €1,525, propylene €1,460/t). ChemOrbis (Dec 2) said the few sellers that have announced December prices are passing on cuts close to the monomer drops, and PE is under more pressure than PP because of ample US supply; Plasteurope said polyethylene prices are set to fall sharply in December. Polymerupdate (Dec 4) put LLDPE spot at €1,255–1,265/t FD NWE, down €20 on the week, with mainland contracts steady and the UK slightly lower; HDPE spot eased, and PP spot fell steeply while contracts stayed largely stable."
+        },
+        {
+          "region": "United States",
+          "text": "Dow’s CEO (Dec 2, per a transcript quoted by ResinBridge, a secondary source) said North American PE settled up 5¢/lb in October and flat in November, and that Dow still sees room for another increase before year-end without giving an amount; Plastics News (Dec 4) said North American PE prices were flat in November. Platts/ChemWeek (Dec 3) called the Americas PE market bearish as the year winds down, and ChemOrbis said US year-end destocking PE offers have arrived later and more selectively than usual, most visibly in Vietnam, Türkiye and Africa. ChemPortal put US HDPE injection (FAS Houston spot) at $905–925/t, down from $1,070–1,090 (assessed Nov 25–27). Polymerupdate (Dec 4) said US PP export prices held steady amid weak demand and ample regional supply."
+        },
+        {
+          "region": "Latin America",
+          "text": "Polymerupdate (Dec 4) said HDPE prices diverged across Latin America amid weak buying and competitive offers, while LLDPE prices moved lower. ChemPortal put Brazil HDPE film CFR spot at $1,200–1,230/t, down from $1,320–1,350 (assessed Nov 25–27). According to ECHEMI and Argus (Nov 30–Dec 2), Brazil’s Gecex committee ordered a technical review of the public-interest adjustment to anti-dumping duties on US and Canadian PE on Nov 26, leaving current rates unchanged; Braskem is seeking duties of $456.10/t on US and $323.16/t on Canadian material. No more Latin American resin transaction prices were seen this week."
+        },
+        {
+          "region": "Africa",
+          "text": "Indorama Eleme’s price list effective Dec 1 (ex Port Harcourt, excluding 7.5% VAT): LLDPE film NGN 2,093,900/t (down NGN 49,900 from the Nov 23 list), HDPE film NGN 2,053,000 (down 100,000) and PP raffia NGN 2,233,900 (down 34,900). ChemOrbis (Dec 4) said US year-end destocking PE offers are biting selectively in some African markets. No other public African price data was seen this week."
+        }
+      ],
+      "export_note": "Export prices are indicative offer or deal ranges; please request a firm quote. No newer public CFR Southeast Asia, PVC or PET export prices were seen this week.",
+      "sources": "Sources: Dalian Commodity Exchange, Zhengzhou Commodity Exchange, 100ppi, Oilchem, CommoPlast, ChemOrbis, Polymerupdate, Plastic4trade, PolyMart, PlasInsight, Credco, Plasteurope, ChemPortal, Plastics News, Reuters, CNBC, Bloomberg, EnergyNow, Indorama Eleme. For reference only; not trading advice."
+    },
+    "fr": {
+      "title": "Hebdo mondial des matières plastiques | Semaine 49, 2026 (30 nov.–4 déc.)",
+      "summary": "Le Brent février a clôturé à 91,63 $, +0,87 % sur la semaine sur le même contrat ; le PP spot chinois gagne 7,73 %, le PEBDL 5,47 % et le PVC 1,18 %, les contrats à terme reculant vendredi ; le PET spot progresse de 2,17 %.",
+      "focus_heading": "Focus de la semaine : brut, PP, PE",
+      "other_heading": "Autres produits en bref",
+      "sections": [
+        {
+          "key": "crude",
+          "tier": "focus",
+          "heading": "Pétrole brut",
+          "text": "Le Brent février a clôturé vendredi à 91,63 $/baril, -1,41 % sur la journée et +0,87 % (0,79 $) sur la semaine par rapport à la clôture de vendredi dernier du même contrat février (90,84 $) ; le contrat de référence est passé de janvier à février durant la semaine, et par rapport à la clôture de janvier de vendredi dernier (95,44 $) le Brent recule d’environ 4,0 %. Le WTI janvier a clôturé à 83,15 $, +0,08 % (0,07 $) sur la semaine, mettant fin à quatre baisses hebdomadaires consécutives. Jeudi, le Brent et le WTI avaient perdu 2,5 % et 3 %. L’emploi américain a reculé de 6 000 postes en novembre contre une hausse attendue de 90 000, et la hausse des stocks américains de brut et de produits a déplacé l’attention vers l’excédent de 2027, au-delà des risques d’approvisionnement au Moyen-Orient comme les attaques de pétroliers près d’Ormuz (Reuters, Bloomberg, EnergyNow, 4 déc.). Le nombre de forages américains était de 607. Bloomberg indique que les positions ouvertes sur le Brent sont au plus bas depuis septembre 2024, la faible liquidité de fin d’année amplifiant les variations ; le Wall Street Journal note que l’OPEP+ a reporté la fixation de ses objectifs 2027."
+        },
+        {
+          "key": "pp",
+          "tier": "focus",
+          "heading": "Polypropylène (PP)",
+          "text": "Le PP raphia spot (100ppi) est passé de 9 483 à 10 217 CNY/t sur la semaine, +7,73 %, plus forte hausse du tableau des plastiques courants ; la référence du 4 déc. était de 10 233 CNY/t, soit 1 025 CNY/t au-dessus du PP2701 (DCE) (489 le 3 déc.). Le PP2701 a clôturé vendredi à 9 208 CNY/t, -178 CNY (1,90 %) sur le règlement précédent mais +4,30 % sur un vendredi (8 828), mettant fin à six séances de hausse (CommoPlast). Oilchem donne une moyenne nationale du raphia de 10 014 CNY/t le 3 déc., +236 CNY (2,42 %) sur la semaine ; la production hebdomadaire était de 674 400 t avec un taux d’utilisation en baisse à 63,70 %, les stocks commerciaux ont reculé de 7,53 % à 636 300 t, et les marges hebdomadaires étaient de 652,59 CNY/t pour le PP issu du pétrole et de 1 451,60 CNY/t pour celui issu du charbon. Offre tendue et événements géopolitiques ont porté le rebond, que la saison creuse a plafonné ; la vente aux enchères de Shenhua Baotou de vendredi a été écoulée à 60,6 % après la vente totale de jeudi (CommoPlast). Le 4 déc., les offres export chinoises de raphia étaient de 1 300 $ FOB Qingdao et de 1 360 $ à Ningbo et Huangpu, soit 85, 120 et 40 $ de plus que le 27 nov. ; selon Oilchem, les acheteurs étrangers restent en retrait avec peu de demandes, et les transactions se concentrent dans le bas de la fourchette. Les producteurs indiens ont fortement baissé le PP à partir du 1er déc."
+        },
+        {
+          "key": "pe",
+          "tier": "focus",
+          "heading": "Polyéthylène (PE)",
+          "text": "Le PEBDL spot (100ppi) gagne 5,47 % à 9 858 CNY/t, le PEBD 4,60 % à 11 367 et le PEHD 0,50 % à 10 100. Le PEBDL L2701 (DCE) a clôturé vendredi à 8 723 CNY/t, -1,82 % (162 CNY) sur la journée et +4,71 % sur un vendredi (8 331). Selon Oilchem, la moyenne du PEBD en Chine a gagné 659 CNY à 10 994 CNY/t (6,38 %) le 3 déc. sous l’effet d’une offre tendue et de la géopolitique, et elle attend une nouvelle hausse de 2,33 % à 11 250 la semaine prochaine ; la production hebdomadaire de PE était de 657 200 t à 70,09 % d’utilisation, avec 163 800 t perdues pour maintenance, et le taux d’activité aval de 41,06 %. CommoPlast indique que plusieurs arrêts imprévus de PEBDL ont soutenu le PE chinois, mais les transformateurs montrent peu d’appétit après la hausse. En offres en dollars, Oilchem situe le film PEBDL à 1 180–1 220 $/t CFR Chine le 4 déc., +5–20 $ sur la journée, avec l’ExxonMobil 2018AY à 1 220 $ CIF Xiamen. Du 27 nov. au 3 déc., Oilchem note que les prix CFR Chine ont surtout progressé de 20–70 $, avec le PEBDL à 1 100–1 130 $/t et le PEBD à 1 250–1 300 $."
+        },
+        {
+          "key": "pvc",
+          "tier": "brief",
+          "heading": "PVC",
+          "text": "Le PVC spot gagne 1,18 % à 5 145 CNY/t (5 085 à l’ouverture) ; le PVC V2701 (DCE) a clôturé vendredi à 5 126 CNY/t, -31 CNY (0,60 %) sur le règlement précédent et +1,53 % sur un vendredi (5 049). CommoPlast indique que les offres de PVC en Chine, locales et à l’export, ont progressé jusqu’en décembre grâce à des contrats à terme plus fermes, au soutien saisonnier des coûts du charbon et à la baisse des stocks commerciaux, tandis que les baisses de décembre-janvier d’un grand producteur taïwanais ont redéfini les références d’importation en Inde et en Asie du Sud-Est, divisant nettement le marché asiatique du PVC. En Inde, PolyMart (4 déc.) rapporte que Reliance a baissé le PVC de 6 000 INR/t à partir du 4 déc. Aucun prix export public plus récent pour le PVC cette semaine."
+        },
+        {
+          "key": "pet",
+          "tier": "brief",
+          "heading": "PET bouteille",
+          "text": "Le spot a ouvert la semaine à 8 339 CNY/t et clôturé à 8 520, +2,17 % (-0,21 % le 4 déc. seul). Le PET PR2701 (ZCE) a clôturé vendredi à 7 896 CNY/t, -148 CNY (1,84 %) sur le règlement précédent mais +1,23 % sur un vendredi (7 800) ; la base spot était de 624,08 CNY/t selon 100ppi. Oilchem situe la moyenne spot grade eau en Chine de l’Est du 27 nov. au 3 déc. à 8 437 CNY/t, +3,14 % avec un approvisionnement tendu en PTA et MEG ; la production hebdomadaire a reculé de 2,97 % à 329 600 t et la marge hebdomadaire était de -212,12 CNY/t, soit une perte réduite de 128,92 CNY ; l’activité aval des boissons gazeuses était de 50–70 %, avec seulement des réapprovisionnements indispensables. Trois producteurs du Jiangsu ont coté 8 420–8 630 CNY/t le 4 déc., en baisse dans la journée jusqu’à une clôture faible (100ppi). Aucun prix export public plus récent pour le PET cette semaine."
+        },
+        {
+          "key": "outlook",
+          "tier": "outlook",
+          "heading": "Perspectives",
+          "text": "Surveiller l’effet des chiffres américains de l’emploi et des stocks sur le brut, les signaux de politique de l’OPEP+ après le report de ses objectifs 2027 et la sécurité autour d’Ormuz ; avec une liquidité de fin d’année réduite, le Brent près de 91 $ peut davantage fluctuer. Le spot chinois du PP se situe maintenant 1 025 CNY/t au-dessus du terme, qui a reculé vendredi : ce niveau élevé fait face à des pressions de rabais ; Oilchem attend une nouvelle hausse du PEBD la semaine prochaine, mais l’activité aval n’est que de 41 % et les prix élevés freinent les achats. Les offres de déstockage de fin d’année continuent de peser sur les prix d’importation en Asie du Sud-Est et en Inde, et les contrats européens d’éthylène et de propylène de décembre ont baissé de 110 €/t, le PE subissant plus de pression que le PP de la part des importations américaines. Acheteurs : acheter par petits lots et ne pas poursuivre le spot élevé ; exportateurs : observer si les offres FOB chinoises tiennent au-dessus de 1 300 $/t."
+        }
+      ],
+      "regions": [
+        {
+          "region": "Asie du Sud-Est",
+          "text": "Credco/ChemOrbis (3 déc.) rapportent qu’un producteur d’Asie du Sud-Est a annoncé ses offres de décembre : PEBD en baisse de 110 $/t par rapport à son précédent avis (film 1 730, injection 1 770, enduction 1 790 $/t CIF Asie du Sud-Est) et PP en baisse de 80 $/t (homo raphia 1 650, bloc copolymère injection 1 800, copolymère random injection 1 900), les négociants notant que les transactions pourraient se conclure bien en dessous. ChemOrbis (4 déc.) indique que les offres d’importation agressives des États-Unis et du Moyen-Orient et de fortes baisses locales ont fait reculer le PE d’Asie du Sud-Est, les offres américaines de déstockage de fin d’année étant les plus visibles au Vietnam ; Polymerupdate situe le film PEBDL en baisse de 30–40 $/t sur la semaine au 2 déc. CommoPlast note que le rebond du PP chinois a peu progressé au Vietnam, les cargaisons sud-coréennes et saoudiennes étant moins chères et le dong ayant perdu 1,76 % sur la semaine ; les acheteurs indonésiens ont résisté aux hausses chinoises avec une roupie à un plus bas historique, et la reprise des importations en Malaisie peine face à un marché local faible."
+        },
+        {
+          "region": "Asie du Sud",
+          "text": "Inde : PolyMart, Plastic4trade et les circulaires d’Indian Oil (30 nov.–1er déc.) montrent que Reliance a baissé le PP à partir du 1er déc. de 13 000 INR/t pour fibres et filaments, 11 000 pour l’injection, 10 000 pour les autres secteurs intérieurs et 8 000 pour les exportations assimilées ; en PE, le PEHD a perdu 7 000 INR, le PEBDL 10 000 et le PEBD 5 000–25 000/t selon le grade, et la protection de prix du PE et du PP a été retirée ; IOCL a suivi. ChemOrbis parle de la troisième baisse du PP en moins de deux semaines. PolyMart (4 déc.) indique que Reliance a baissé le PVC de 6 000 INR/t à partir du 4 déc., et Reliance a annoncé les programmes d’incitation X et Y de décembre (Plastemart, 4–5 déc.). Polymerupdate situe les offres d’importation de film PEBDL en Inde en baisse de 50–60 $/t sur la semaine au 2 déc. La roupie s’est affaiblie de 92,04 pour un dollar le 1er déc. à 93,19 le 3 déc. Bangladesh : aucune donnée publique de prix pour le Bangladesh cette semaine (Polymerupdate n’a signalé le 3 déc. que la baisse des prix des polymères recyclés, détails réservés aux abonnés)."
+        },
+        {
+          "region": "Europe",
+          "text": "Les contrats d’éthylène et de propylène de décembre ont tous deux été fixés 110 €/t sous novembre (éthylène 1 525 €, propylène 1 460 €/t). ChemOrbis (2 déc.) indique que les rares vendeurs ayant annoncé leurs prix de décembre répercutent des baisses proches de celles des monomères, et que le PE subit plus de pression que le PP en raison de l’offre américaine abondante ; Plasteurope annonce une forte baisse des prix du polyéthylène en décembre. Polymerupdate (4 déc.) situe le PEBDL spot à 1 255–1 265 €/t FD NWE, -20 € sur la semaine, avec des contrats stables sur le continent et en légère baisse au Royaume-Uni ; le PEHD spot s’est tassé, et le PP spot a fortement reculé tandis que les contrats sont restés largement stables."
+        },
+        {
+          "region": "États-Unis",
+          "text": "Le PDG de Dow (2 déc., d’après une transcription citée par ResinBridge, source secondaire) indique que le PE nord-américain a été réglé en hausse de 5 ¢/lb en octobre et stable en novembre, et que Dow voit encore de la place pour une nouvelle hausse avant la fin de l’année sans en donner le montant ; Plastics News (4 déc.) indique que les prix du PE nord-américain étaient stables en novembre. Platts/ChemWeek (3 déc.) juge le marché américain du PE baissier à l’approche de la fin d’année, et ChemOrbis note que les offres américaines de déstockage de PE sont arrivées plus tard et de façon plus sélective que d’habitude, surtout au Vietnam, en Turquie et en Afrique. ChemPortal situe le PEHD injection américain (spot FAS Houston) à 905–925 $/t, contre 1 070–1 090 (évaluation des 25–27 nov.). Polymerupdate (4 déc.) indique que les prix d’export du PP américain sont restés stables face à une demande faible et une offre régionale abondante."
+        },
+        {
+          "region": "Amérique latine",
+          "text": "Polymerupdate (4 déc.) indique que les prix du PEHD divergent en Amérique latine entre achats faibles et offres concurrentielles, tandis que ceux du PEBDL reculent. ChemPortal situe le film PEHD CFR Brésil spot à 1 200–1 230 $/t, contre 1 320–1 350 (évaluation des 25–27 nov.). Selon ECHEMI et Argus (30 nov.–2 déc.), le comité brésilien Gecex a ordonné le 26 nov. un réexamen technique de l’ajustement d’intérêt public des droits antidumping sur le PE américain et canadien, sans modifier les taux actuels ; Braskem demande des droits de 456,10 $/t sur le produit américain et 323,16 $/t sur le canadien. Aucun autre prix de transaction de résines en Amérique latine cette semaine."
+        },
+        {
+          "region": "Afrique",
+          "text": "Liste de prix d’Indorama Eleme en vigueur depuis le 1er déc. (départ Port Harcourt, hors TVA de 7,5 %) : film PEBDL 2 093 900 NGN/t (-49 900 NGN par rapport à la liste du 23 nov.), film PEHD 2 053 000 NGN (-100 000) et raphia PP 2 233 900 NGN (-34 900). ChemOrbis (4 déc.) indique que les offres américaines de déstockage de PE de fin d’année mordent de façon sélective sur certains marchés africains. Aucune autre donnée publique de prix en Afrique cette semaine."
+        }
+      ],
+      "export_note": "Les prix export sont des fourchettes indicatives ; merci de demander une offre ferme. Aucun prix export public plus récent pour l’Asie du Sud-Est (CFR), le PVC ou le PET cette semaine.",
+      "sources": "Sources : Bourses de Dalian et de Zhengzhou, 100ppi, Oilchem, CommoPlast, ChemOrbis, Polymerupdate, Plastic4trade, PolyMart, PlasInsight, Credco, Plasteurope, ChemPortal, Plastics News, Reuters, CNBC, Bloomberg, EnergyNow, Indorama Eleme. À titre indicatif ; ne constitue pas un conseil de trading."
+    },
+    "es": {
+      "title": "Semanario global de materias primas plásticas | Semana 49, 2026 (30 nov.–4 dic.)",
+      "summary": "El Brent de febrero cerró en 91,63 $, +0,87 % en la semana sobre el mismo contrato; el PP spot chino subió 7,73 %, el PEBDL 5,47 % y el PVC 1,18 %, con los futuros retrocediendo el viernes; el PET spot ganó 2,17 %.",
+      "focus_heading": "Enfoque de la semana: crudo, PP, PE",
+      "other_heading": "Otros productos en breve",
+      "sections": [
+        {
+          "key": "crude",
+          "tier": "focus",
+          "heading": "Crudo",
+          "text": "El Brent de febrero cerró el viernes en 91,63 $/barril, -1,41 % en el día y +0,87 % (0,79 $) en la semana frente al cierre del viernes pasado del mismo contrato de febrero (90,84 $); el contrato de referencia pasó de enero a febrero durante la semana, y frente al cierre de enero del viernes pasado (95,44 $) el Brent cae cerca de un 4,0 %. El WTI de enero cerró en 83,15 $, +0,08 % (0,07 $) en la semana, cortando cuatro semanas seguidas de caídas. El jueves el Brent y el WTI habían caído 2,5 % y 3 %. El empleo en EE. UU. cayó en 6.000 puestos en noviembre frente a un aumento esperado de 90.000, y el aumento de los inventarios estadounidenses de crudo y combustibles desplazó la atención al excedente de 2027, por encima de los riesgos de suministro en Oriente Medio, como los ataques a petroleros cerca de Ormuz (Reuters, Bloomberg, EnergyNow, 4 dic.). El número de torres en EE. UU. fue de 607. Bloomberg indica que el interés abierto del Brent cayó a su mínimo desde septiembre de 2024 y que la poca liquidez de fin de año amplifica las oscilaciones; The Wall Street Journal señala que la OPEP+ aplazó la fijación de sus objetivos de 2027."
+        },
+        {
+          "key": "pp",
+          "tier": "focus",
+          "heading": "Polipropileno (PP)",
+          "text": "El PP raffia spot (100ppi) subió de 9.483 a 10.217 CNY/t en la semana, +7,73 %, la mayor alza de la tabla de plásticos de uso general; la referencia del 4 dic. fue de 10.233 CNY/t, 1.025 CNY/t por encima del PP2701 (DCE) (489 el 3 dic.). El PP2701 cerró el viernes en 9.208 CNY/t, -178 CNY (1,90 %) frente a la liquidación anterior pero +4,30 % frente al viernes pasado (8.828), tras seis sesiones seguidas de alzas (CommoPlast). Oilchem sitúa el promedio nacional del raffia en 10.014 CNY/t el 3 dic., +236 CNY (2,42 %) en la semana; la producción semanal fue de 674.400 t con la utilización bajando a 63,70 %, los inventarios comerciales cayeron 7,53 % a 636.300 t, y los márgenes semanales fueron de 652,59 CNY/t para el PP de petróleo y 1.451,60 CNY/t para el de carbón. La oferta ajustada y los hechos geopolíticos impulsaron el rebote, que la temporada baja de demanda limitó; la subasta de Shenhua Baotou del viernes se vendió en un 60,6 % tras la venta total del jueves (CommoPlast). El 4 dic., las ofertas de exportación chinas de raffia fueron de 1.300 $ FOB Qingdao y 1.360 $ en Ningbo y Huangpu, 85, 120 y 40 $ más que el 27 nov.; según Oilchem, los compradores extranjeros siguen a la espera con pocas consultas, y las operaciones se concentran en el extremo bajo. Los productores indios recortaron fuertemente el PP desde el 1 de dic."
+        },
+        {
+          "key": "pe",
+          "tier": "focus",
+          "heading": "Polietileno (PE)",
+          "text": "El PEBDL spot (100ppi) subió 5,47 % a 9.858 CNY/t, el PEBD 4,60 % a 11.367 y el PEAD 0,50 % a 10.100. El PEBDL L2701 (DCE) cerró el viernes en 8.723 CNY/t, -1,82 % (162 CNY) en el día y +4,71 % frente al viernes pasado (8.331). Según Oilchem, el promedio principal del PEBD en China subió 659 CNY a 10.994 CNY/t (6,38 %) el 3 dic. por la oferta ajustada y la geopolítica, y prevé otra alza de 2,33 % a 11.250 la próxima semana; la producción semanal de PE fue de 657.200 t con 70,09 % de utilización, con 163.800 t perdidas por mantenimiento, y la actividad aguas abajo de 41,06 %. CommoPlast indica que varias paradas imprevistas de PEBDL impulsaron el PE chino, aunque los transformadores mostraron poco interés tras la subida. En ofertas en dólares, Oilchem sitúa el film PEBDL en 1.180–1.220 $/t CFR China el 4 dic., +5–20 $ en el día, con el ExxonMobil 2018AY en 1.220 $ CIF Xiamen. Del 27 nov. al 3 dic., Oilchem señala que los precios CFR China subieron en su mayoría 20–70 $, con el PEBDL en 1.100–1.130 $/t y el PEBD en 1.250–1.300 $."
+        },
+        {
+          "key": "pvc",
+          "tier": "brief",
+          "heading": "PVC",
+          "text": "El PVC spot subió 1,18 % a 5.145 CNY/t (5.085 al inicio); el PVC V2701 (DCE) cerró el viernes en 5.126 CNY/t, -31 CNY (0,60 %) frente a la liquidación anterior y +1,53 % frente al viernes pasado (5.049). CommoPlast indica que las ofertas de PVC en China, internas y de exportación, subieron hacia diciembre por unos futuros más firmes, el apoyo estacional del costo del carbón y la caída de los inventarios comerciales, mientras que los recortes de diciembre-enero de un gran productor taiwanés redefinieron las referencias de importación en India y el Sudeste Asiático, dividiendo con claridad el mercado asiático de PVC. En India, PolyMart (4 dic.) informó que Reliance recortó el PVC en 6.000 INR/t desde el 4 dic. Esta semana no se vieron precios de exportación públicos más recientes para el PVC."
+        },
+        {
+          "key": "pet",
+          "tier": "brief",
+          "heading": "PET botella",
+          "text": "El spot abrió la semana en 8.339 CNY/t y cerró en 8.520, +2,17 % (-0,21 % solo el 4 dic.). El PET PR2701 (ZCE) cerró el viernes en 7.896 CNY/t, -148 CNY (1,84 %) frente a la liquidación anterior pero +1,23 % frente al viernes pasado (7.800); la base spot fue de 624,08 CNY/t según 100ppi. Oilchem sitúa el promedio spot de grado botella de agua en China oriental del 27 nov. al 3 dic. en 8.437 CNY/t, +3,14 % por el suministro ajustado de PTA y MEG; la producción semanal cayó 2,97 % a 329.600 t y el margen semanal fue de -212,12 CNY/t, una pérdida reducida en 128,92 CNY; la actividad aguas abajo de refrescos fue de 50–70 %, con solo reposición indispensable. Tres productores de Jiangsu cotizaron 8.420–8.630 CNY/t el 4 dic., bajando durante el día hasta un cierre débil (100ppi). Esta semana no se vieron precios de exportación públicos más recientes para el PET."
+        },
+        {
+          "key": "outlook",
+          "tier": "outlook",
+          "heading": "Perspectivas",
+          "text": "Atención a cómo los datos de empleo e inventarios de EE. UU. influyen en el crudo, a las señales de política de la OPEP+ tras aplazar sus objetivos de 2027 y a la seguridad en Ormuz; con la liquidez reducida de fin de año, el Brent cerca de 91 $ puede oscilar más. El spot chino de PP está ahora 1.025 CNY/t por encima del futuro, que cayó el viernes, por lo que ese nivel alto enfrenta presión de descuentos; Oilchem espera que el PEBD suba de nuevo la próxima semana, pero la actividad aguas abajo es de solo 41 % y los precios altos frenan las compras. Las ofertas de liquidación de fin de año siguen presionando los precios de importación en el Sudeste Asiático e India, y los contratos europeos de etileno y propileno de diciembre bajaron 110 €/t, con el PE sufriendo más presión que el PP por las importaciones estadounidenses. Compradores: comprar en lotes pequeños y no perseguir el spot alto; exportadores: vigilar si las ofertas FOB chinas se mantienen por encima de 1.300 $/t."
+        }
+      ],
+      "regions": [
+        {
+          "region": "Sudeste Asiático",
+          "text": "Credco/ChemOrbis (3 dic.) informan de que un productor del Sudeste Asiático anunció sus ofertas de diciembre: PEBD con una baja de 110 $/t frente a su aviso anterior (film 1.730, inyección 1.770, recubrimiento 1.790 $/t CIF Sudeste Asiático) y PP con una baja de 80 $/t (homo raffia 1.650, bloque inyección 1.800, random inyección 1.900), y los comerciantes señalan que las operaciones podrían cerrarse bastante por debajo. ChemOrbis (4 dic.) indica que las agresivas ofertas de importación de EE. UU. y Oriente Medio y los fuertes recortes locales empujaron a la baja el PE del Sudeste Asiático, con las ofertas estadounidenses de liquidación de fin de año más visibles en Vietnam; Polymerupdate sitúa el film PEBDL con una baja de 30–40 $/t en la semana al 2 dic. CommoPlast señala que el rebote del PP chino avanzó poco en Vietnam, con cargamentos surcoreanos y saudíes más baratos y el dong cayendo 1,76 % en la semana; los compradores indonesios resistieron las alzas chinas con una rupia en mínimos históricos, y la recuperación de las importaciones en Malasia choca con un mercado local débil."
+        },
+        {
+          "region": "Asia del Sur",
+          "text": "India: PolyMart, Plastic4trade y circulares de Indian Oil (30 nov.–1 dic.) muestran que Reliance recortó el PP desde el 1 de dic. en 13.000 INR/t para fibra y filamento, 11.000 para inyección, 10.000 para otros sectores internos y 8.000 para exportaciones asimiladas; en PE, el PEAD bajó 7.000 INR, el PEBDL 10.000 y el PEBD 5.000–25.000/t según el grado, y se retiró la protección de precios de PE y PP; IOCL siguió. ChemOrbis habla del tercer recorte del PP en menos de dos semanas. PolyMart (4 dic.) indica que Reliance recortó el PVC en 6.000 INR/t desde el 4 dic., y Reliance anunció los esquemas de incentivos X e Y de diciembre (Plastemart, 4–5 dic.). Polymerupdate sitúa las ofertas de importación de film PEBDL en India con una baja de 50–60 $/t en la semana al 2 dic. La rupia se debilitó de 92,04 por dólar el 1 dic. a 93,19 el 3 dic. Bangladés: esta semana no hay datos públicos de precios de Bangladés (Polymerupdate solo informó el 3 dic. de precios más bajos de polímeros reciclados, con detalles de pago)."
+        },
+        {
+          "region": "Europa",
+          "text": "Los contratos de etileno y propileno de diciembre se fijaron ambos 110 €/t por debajo de noviembre (etileno 1.525 €, propileno 1.460 €/t). ChemOrbis (2 dic.) indica que los pocos vendedores que han anunciado precios de diciembre trasladan recortes cercanos a los de los monómeros, y que el PE sufre más presión que el PP por la abundante oferta estadounidense; Plasteurope anticipa una fuerte caída de los precios del polietileno en diciembre. Polymerupdate (4 dic.) sitúa el PEBDL spot en 1.255–1.265 €/t FD NWE, -20 € en la semana, con contratos estables en el continente y algo más bajos en el Reino Unido; el PEAD spot se suavizó, y el PP spot cayó con fuerza mientras los contratos se mantuvieron en gran medida estables."
+        },
+        {
+          "region": "Estados Unidos",
+          "text": "El consejero delegado de Dow (2 dic., según una transcripción citada por ResinBridge, fuente secundaria) indicó que el PE norteamericano se liquidó con alza de 5 ¢/lb en octubre y estable en noviembre, y que Dow aún ve margen para otra subida antes de fin de año sin dar una cifra; Plastics News (4 dic.) indica que los precios del PE norteamericano fueron estables en noviembre. Platts/ChemWeek (3 dic.) calificó de bajista el mercado de PE de América al acercarse el fin de año, y ChemOrbis señala que las ofertas estadounidenses de liquidación de PE llegaron más tarde y de forma más selectiva que de costumbre, sobre todo en Vietnam, Turquía y África. ChemPortal sitúa el PEAD inyección de EE. UU. (spot FAS Houston) en 905–925 $/t, frente a 1.070–1.090 (evaluación del 25–27 nov.). Polymerupdate (4 dic.) indica que los precios de exportación del PP estadounidense se mantuvieron estables con demanda débil y abundante oferta regional."
+        },
+        {
+          "region": "América Latina",
+          "text": "Polymerupdate (4 dic.) indica que los precios del PEAD divergen en América Latina entre compras débiles y ofertas competitivas, mientras que los del PEBDL bajan. ChemPortal sitúa el film PEAD CFR Brasil spot en 1.200–1.230 $/t, frente a 1.320–1.350 (evaluación del 25–27 nov.). Según ECHEMI y Argus (30 nov.–2 dic.), el comité brasileño Gecex ordenó el 26 nov. una revisión técnica del ajuste de interés público de los derechos antidumping sobre el PE de EE. UU. y Canadá, sin cambiar las tasas actuales; Braskem pide derechos de 456,10 $/t para el producto estadounidense y 323,16 $/t para el canadiense. Esta semana no se vieron más precios de transacción de resinas en América Latina."
+        },
+        {
+          "region": "África",
+          "text": "Lista de precios de Indorama Eleme vigente desde el 1 de dic. (ex Port Harcourt, sin 7,5 % de IVA): film PEBDL 2.093.900 NGN/t (-49.900 NGN frente a la lista del 23 nov.), film PEAD 2.053.000 NGN (-100.000) y raffia PP 2.233.900 NGN (-34.900). ChemOrbis (4 dic.) indica que las ofertas estadounidenses de liquidación de PE de fin de año calan de forma selectiva en algunos mercados africanos. Esta semana no se vieron otros datos públicos de precios en África."
+        }
+      ],
+      "export_note": "Los precios de exportación son rangos indicativos; solicite una cotización firme. Esta semana no se vieron precios de exportación públicos más recientes para el Sudeste Asiático (CFR), PVC o PET.",
+      "sources": "Fuentes: Bolsas de Dalian y Zhengzhou, 100ppi, Oilchem, CommoPlast, ChemOrbis, Polymerupdate, Plastic4trade, PolyMart, PlasInsight, Credco, Plasteurope, ChemPortal, Plastics News, Reuters, CNBC, Bloomberg, EnergyNow, Indorama Eleme. Solo como referencia; no es asesoramiento de inversión."
+    },
+    "pt": {
+      "title": "Semanal global de matérias-primas plásticas | Semana 49, 2026 (30 nov.–4 dez.)",
+      "summary": "O Brent de fevereiro fechou a US$ 91,63, +0,87 % na semana no mesmo contrato; o PP spot chinês subiu 7,73 %, o PEBDL 5,47 % e o PVC 1,18 %, com os futuros recuando na sexta-feira; o PET spot ganhou 2,17 %.",
+      "focus_heading": "Foco da semana: petróleo, PP, PE",
+      "other_heading": "Outros produtos em resumo",
+      "sections": [
+        {
+          "key": "crude",
+          "tier": "focus",
+          "heading": "Petróleo",
+          "text": "O Brent de fevereiro fechou na sexta-feira a US$ 91,63/barril, -1,41 % no dia e +0,87 % (US$ 0,79) na semana frente ao fechamento da sexta passada do mesmo contrato de fevereiro (US$ 90,84); o contrato de referência passou de janeiro para fevereiro durante a semana, e frente ao fechamento de janeiro da sexta passada (US$ 95,44) o Brent cai cerca de 4,0 %. O WTI de janeiro fechou a US$ 83,15, +0,08 % (US$ 0,07) na semana, encerrando quatro semanas seguidas de queda. Na quinta-feira, Brent e WTI haviam caído 2,5 % e 3 %. O emprego nos EUA caiu em 6.000 vagas em novembro, contra alta esperada de 90.000, e o aumento dos estoques americanos de petróleo e combustíveis deslocou a atenção para o excedente de 2027, acima dos riscos de oferta no Oriente Médio, como ataques a petroleiros perto de Ormuz (Reuters, Bloomberg, EnergyNow, 4 dez.). O número de sondas nos EUA foi de 607. A Bloomberg diz que o interesse em aberto do Brent caiu ao menor nível desde setembro de 2024 e que a baixa liquidez de fim de ano amplia as oscilações; o Wall Street Journal observa que a OPEP+ adiou a definição de suas metas de 2027."
+        },
+        {
+          "key": "pp",
+          "tier": "focus",
+          "heading": "Polipropileno (PP)",
+          "text": "O PP ráfia spot (100ppi) subiu de 9.483 para 10.217 CNY/t na semana, +7,73 %, a maior alta da tabela de plásticos de uso geral; a referência de 4 dez. foi de 10.233 CNY/t, 1.025 CNY/t acima do PP2701 (DCE) (489 em 3 dez.). O PP2701 fechou a sexta-feira a 9.208 CNY/t, -178 CNY (1,90 %) frente à liquidação anterior, mas +4,30 % frente à sexta passada (8.828), após seis pregões seguidos de alta (CommoPlast). A Oilchem situa a média nacional da ráfia em 10.014 CNY/t em 3 dez., +236 CNY (2,42 %) na semana; a produção semanal foi de 674.400 t com a utilização caindo para 63,70 %, os estoques comerciais caíram 7,53 % para 636.300 t, e as margens semanais foram de 652,59 CNY/t para o PP de petróleo e 1.451,60 CNY/t para o de carvão. A oferta apertada e os fatos geopolíticos impulsionaram o repique, que a baixa temporada de demanda limitou; o leilão da Shenhua Baotou na sexta-feira vendeu 60,6 % após a venda total de quinta (CommoPlast). Em 4 dez., as ofertas de exportação chinesas de ráfia foram de US$ 1.300 FOB Qingdao e US$ 1.360 em Ningbo e Huangpu, US$ 85, 120 e 40 acima de 27 nov.; segundo a Oilchem, os compradores estrangeiros seguem de lado com poucas consultas, e os negócios se concentram na faixa baixa. Os produtores indianos cortaram fortemente o PP a partir de 1º de dez."
+        },
+        {
+          "key": "pe",
+          "tier": "focus",
+          "heading": "Polietileno (PE)",
+          "text": "O PEBDL spot (100ppi) subiu 5,47 % para 9.858 CNY/t, o PEBD 4,60 % para 11.367 e o PEAD 0,50 % para 10.100. O PEBDL L2701 (DCE) fechou a sexta-feira a 8.723 CNY/t, -1,82 % (162 CNY) no dia e +4,71 % frente à sexta passada (8.331). Segundo a Oilchem, a média principal do PEBD na China subiu 659 CNY para 10.994 CNY/t (6,38 %) em 3 dez. pela oferta apertada e pela geopolítica, e ela prevê nova alta de 2,33 % para 11.250 na próxima semana; a produção semanal de PE foi de 657.200 t com 70,09 % de utilização, com 163.800 t perdidas por manutenção, e a atividade a jusante de 41,06 %. A CommoPlast informa que várias paradas não planejadas de PEBDL impulsionaram o PE chinês, embora os transformadores tenham mostrado pouco interesse após a alta. Em ofertas em dólares, a Oilchem situa o filme PEBDL em US$ 1.180–1.220/t CFR China em 4 dez., +US$ 5–20 no dia, com o ExxonMobil 2018AY a US$ 1.220 CIF Xiamen. De 27 nov. a 3 dez., a Oilchem diz que os preços CFR China subiram em sua maioria US$ 20–70, com o PEBDL a US$ 1.100–1.130/t e o PEBD a US$ 1.250–1.300."
+        },
+        {
+          "key": "pvc",
+          "tier": "brief",
+          "heading": "PVC",
+          "text": "O PVC spot subiu 1,18 % para 5.145 CNY/t (5.085 na abertura); o PVC V2701 (DCE) fechou a sexta-feira a 5.126 CNY/t, -31 CNY (0,60 %) frente à liquidação anterior e +1,53 % frente à sexta passada (5.049). A CommoPlast informa que as ofertas de PVC na China, internas e de exportação, subiram rumo a dezembro com futuros mais firmes, o apoio sazonal do custo do carvão e a queda dos estoques comerciais, enquanto os cortes de dezembro-janeiro de um grande produtor taiwanês redefiniram as referências de importação na Índia e no Sudeste Asiático, dividindo claramente o mercado asiático de PVC. Na Índia, a PolyMart (4 dez.) informou que a Reliance cortou o PVC em INR 6.000/t a partir de 4 dez. Nenhum preço público de exportação mais recente para PVC foi visto esta semana."
+        },
+        {
+          "key": "pet",
+          "tier": "brief",
+          "heading": "PET garrafa",
+          "text": "O spot abriu a semana a 8.339 CNY/t e fechou a 8.520, +2,17 % (-0,21 % apenas em 4 dez.). O PET PR2701 (ZCE) fechou a sexta-feira a 7.896 CNY/t, -148 CNY (1,84 %) frente à liquidação anterior, mas +1,23 % frente à sexta passada (7.800); a base spot foi de 624,08 CNY/t segundo a 100ppi. A Oilchem situa a média spot de grau garrafa de água no leste da China de 27 nov. a 3 dez. em 8.437 CNY/t, +3,14 % com o fornecimento apertado de PTA e MEG; a produção semanal caiu 2,97 % para 329.600 t e a margem semanal foi de -212,12 CNY/t, prejuízo reduzido em 128,92 CNY; a atividade a jusante de refrigerantes foi de 50–70 %, com apenas reposição indispensável. Três produtores de Jiangsu cotaram 8.420–8.630 CNY/t em 4 dez., caindo ao longo do dia até um fechamento fraco (100ppi). Nenhum preço público de exportação mais recente para PET foi visto esta semana."
+        },
+        {
+          "key": "outlook",
+          "tier": "outlook",
+          "heading": "Perspectivas",
+          "text": "Atenção a como os dados de emprego e estoques dos EUA influenciam o petróleo, aos sinais de política da OPEP+ após adiar suas metas de 2027 e à segurança em Ormuz; com a liquidez reduzida de fim de ano, o Brent perto de US$ 91 pode oscilar mais. O spot chinês de PP está agora CNY 1.025/t acima do futuro, que caiu na sexta-feira, de modo que esse nível alto enfrenta pressão de descontos; a Oilchem espera nova alta do PEBD na próxima semana, mas a atividade a jusante é de apenas 41 % e os preços altos freiam as compras. As ofertas de queima de estoques de fim de ano seguem pressionando os preços de importação no Sudeste Asiático e na Índia, e os contratos europeus de etileno e propileno de dezembro caíram EUR 110/t, com o PE sofrendo mais pressão que o PP por causa das importações americanas. Compradores: comprar em lotes pequenos e não perseguir o spot alto; exportadores: observar se as ofertas FOB chinesas se mantêm acima de US$ 1.300/t."
+        }
+      ],
+      "regions": [
+        {
+          "region": "Sudeste Asiático",
+          "text": "Credco/ChemOrbis (3 dez.) informam que um produtor do Sudeste Asiático anunciou suas ofertas de dezembro: PEBD em queda de US$ 110/t frente ao aviso anterior (filme 1.730, injeção 1.770, revestimento 1.790 US$/t CIF Sudeste Asiático) e PP em queda de US$ 80/t (homo ráfia 1.650, bloco injeção 1.800, random injeção 1.900), e os comerciantes observam que os negócios podem fechar bem abaixo. A ChemOrbis (4 dez.) diz que ofertas agressivas de importação dos EUA e do Oriente Médio e fortes cortes locais empurraram o PE do Sudeste Asiático para baixo, com as ofertas americanas de queima de estoque de fim de ano mais visíveis no Vietnã; a Polymerupdate situa o filme PEBDL em queda de US$ 30–40/t na semana até 2 dez. A CommoPlast observa que o repique do PP chinês avançou pouco no Vietnã, com cargas sul-coreanas e sauditas mais baratas e o dong caindo 1,76 % na semana; compradores indonésios resistiram às altas chinesas com a rupia em mínima histórica, e a recuperação das importações na Malásia esbarra em um mercado local fraco."
+        },
+        {
+          "region": "Sul da Ásia",
+          "text": "Índia: PolyMart, Plastic4trade e circulares da Indian Oil (30 nov.–1º dez.) mostram que a Reliance cortou o PP a partir de 1º dez. em INR 13.000/t para fibra e filamento, 11.000 para injeção, 10.000 para outros setores internos e 8.000 para exportações equiparadas; no PE, o PEAD caiu INR 7.000, o PEBDL 10.000 e o PEBD 5.000–25.000/t conforme o grade, e a proteção de preço de PE e PP foi retirada; a IOCL acompanhou. A ChemOrbis fala no terceiro corte do PP em menos de duas semanas. A PolyMart (4 dez.) informa que a Reliance cortou o PVC em INR 6.000/t a partir de 4 dez., e a Reliance anunciou os esquemas de incentivo X e Y de dezembro (Plastemart, 4–5 dez.). A Polymerupdate situa as ofertas de importação de filme PEBDL na Índia em queda de US$ 50–60/t na semana até 2 dez. A rupia enfraqueceu de 92,04 por dólar em 1º dez. para 93,19 em 3 dez. Bangladesh: não há dados públicos de preços de Bangladesh esta semana (a Polymerupdate só informou em 3 dez. preços menores de polímeros reciclados, com detalhes para assinantes)."
+        },
+        {
+          "region": "Europa",
+          "text": "Os contratos de etileno e propileno de dezembro fecharam ambos EUR 110/t abaixo de novembro (etileno EUR 1.525, propileno EUR 1.460/t). A ChemOrbis (2 dez.) diz que os poucos vendedores que anunciaram preços de dezembro repassam cortes próximos aos dos monômeros, e que o PE sofre mais pressão que o PP pela oferta americana abundante; a Plasteurope prevê queda forte dos preços do polietileno em dezembro. A Polymerupdate (4 dez.) situa o PEBDL spot em EUR 1.255–1.265/t FD NWE, -EUR 20 na semana, com contratos estáveis no continente e levemente menores no Reino Unido; o PEAD spot cedeu, e o PP spot caiu forte enquanto os contratos ficaram em grande parte estáveis."
+        },
+        {
+          "region": "Estados Unidos",
+          "text": "O presidente-executivo da Dow (2 dez., segundo transcrição citada pela ResinBridge, fonte secundária) disse que o PE norte-americano fechou em alta de 5 ¢/lb em outubro e estável em novembro, e que a Dow ainda vê espaço para outro aumento antes do fim do ano sem informar o valor; a Plastics News (4 dez.) diz que os preços do PE norte-americano ficaram estáveis em novembro. A Platts/ChemWeek (3 dez.) classificou de baixista o mercado de PE das Américas com a aproximação do fim do ano, e a ChemOrbis observa que as ofertas americanas de queima de estoque de PE chegaram mais tarde e de forma mais seletiva que o habitual, sobretudo no Vietnã, na Turquia e na África. A ChemPortal situa o PEAD injeção dos EUA (spot FAS Houston) em US$ 905–925/t, contra 1.070–1.090 (avaliação de 25–27 nov.). A Polymerupdate (4 dez.) diz que os preços de exportação do PP americano ficaram estáveis com demanda fraca e oferta regional abundante."
+        },
+        {
+          "region": "América Latina",
+          "text": "A Polymerupdate (4 dez.) diz que os preços do PEAD divergem na América Latina entre compras fracas e ofertas competitivas, enquanto os do PEBDL recuam. A ChemPortal situa o filme PEAD CFR Brasil spot em US$ 1.200–1.230/t, contra 1.320–1.350 (avaliação de 25–27 nov.). Segundo ECHEMI e Argus (30 nov.–2 dez.), o comitê brasileiro Gecex determinou em 26 nov. uma revisão técnica do ajuste de interesse público das tarifas antidumping sobre o PE dos EUA e do Canadá, sem alterar as alíquotas atuais; a Braskem pede tarifas de US$ 456,10/t sobre o produto americano e US$ 323,16/t sobre o canadense. Nenhum outro preço de transação de resinas na América Latina foi visto esta semana."
+        },
+        {
+          "region": "África",
+          "text": "Lista de preços da Indorama Eleme em vigor desde 1º dez. (ex Port Harcourt, sem 7,5 % de IVA): filme PEBDL NGN 2.093.900/t (-NGN 49.900 frente à lista de 23 nov.), filme PEAD NGN 2.053.000 (-100.000) e ráfia PP NGN 2.233.900 (-34.900). A ChemOrbis (4 dez.) diz que as ofertas americanas de queima de estoque de PE de fim de ano mordem de forma seletiva em alguns mercados africanos. Nenhum outro dado público de preços na África foi visto esta semana."
+        }
+      ],
+      "export_note": "Os preços de exportação são faixas indicativas; solicite uma cotação firme. Nenhum preço de exportação público mais recente para Sudeste Asiático (CFR), PVC ou PET foi visto esta semana.",
+      "sources": "Fontes: Bolsas de Dalian e Zhengzhou, 100ppi, Oilchem, CommoPlast, ChemOrbis, Polymerupdate, Plastic4trade, PolyMart, PlasInsight, Credco, Plasteurope, ChemPortal, Plastics News, Reuters, CNBC, Bloomberg, EnergyNow, Indorama Eleme. Apenas referência; não é recomendação de investimento."
+    }
+  },
+  "disclaimer": "For reference only; not investment advice."
+}
